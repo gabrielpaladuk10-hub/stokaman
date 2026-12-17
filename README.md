@@ -38,3 +38,8 @@ Untuk build produksi ke `frontend/dist`:
 cd frontend
 npm run build
 ```
+
+## Deploy ke Vercel
+Lihat [DEPLOY-VERCEL.md](./DEPLOY-VERCEL.md). Pilih Root Directory repository (`./`), bukan `frontend/`, karena deployment membutuhkan folder `api/` dan `backend/`.
+
+**Catatan database:** konfigurasi Vercel ini memakai SQLite di `/tmp` untuk demo saja. Gunakan database persisten eksternal sebelum menyimpan data produksi.
